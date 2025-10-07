@@ -1,0 +1,15 @@
+h1{
+background-color: yellowgreen;
+border: 2px solid black;
+}
+
+@media(width: 200px){
+  h1{
+background-color: magenta;
+  }
+  div{
+    background-color: blue;
+    height: 100px;  
+  }
+}
+   

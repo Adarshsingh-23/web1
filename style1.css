@@ -1,0 +1,42 @@
+.n1{
+    background: darkgreen
+}
+/* adjacent sibling */
+p+ h3{
+color:#ff69b4;
+text-decoration: underline;
+}
+button{
+    color:cornsilk;
+}
+nav li a{
+    background-color: #ff69b4;
+}
+input[type="text"]{
+    color:red;
+}
+input[type="password"]{
+    color:coral
+}
+input[type]{
+    color:#f8f8ff
+}
+
+button:hover{
+background-color: black;
+
+color:white;
+} 
+h3:hover{
+    text-decoration: overline;
+}
+
+h1::first-letter{
+    color:rgb(255, 0, 221);
+}
+h1 ::first-line{
+     color: red;
+}
+h1::selection{
+    color:azure;
+}

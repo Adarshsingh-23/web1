@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+    </style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+
+    <form action="/actions server" method="get">
+        <input type="text" name="firstname" placeholder="First name" required>
+        <input type="text" name="lastname" placeholder="Last name" required>
+        <br><br>
+
+        <label>Please select your gender:</label>
+        <select name="gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+        <br><br>
+
+        <label>
+            <input type="checkbox" name="agree" required>
+            Do you agree to all terms of service?
+        </label>
+        <br><br>
+
+        <!-- Button ko submit type dena hoga -->
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
